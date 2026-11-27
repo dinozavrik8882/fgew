@@ -1,0 +1,11 @@
+{
+  "key.category.hotbarlayout.controls": "Hotbar Layout",
+  "key.hotbarlayout.save": "Save layout (H)",
+  "key.hotbarlayout.restore": "Restore layout (K)",
+  "message.hotbarlayout.saved": "Layout saved.",
+  "message.hotbarlayout.no_layout": "Save a layout first with H.",
+  "message.hotbarlayout.restored": "Restore finished. Moved: %s, not found: %s.",
+  "message.hotbarlayout.close_screen": "Close your inventory or container before restoring.",
+  "message.hotbarlayout.save_error": "Could not save layout.",
+  "message.hotbarlayout.load_error": "Could not read layout."
+}

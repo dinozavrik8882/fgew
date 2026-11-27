@@ -1,0 +1,11 @@
+{
+  "key.category.hotbarlayout.controls": "Раскладка хотбара",
+  "key.hotbarlayout.save": "Сохранить раскладку (H)",
+  "key.hotbarlayout.restore": "Восстановить раскладку (K)",
+  "message.hotbarlayout.saved": "Раскладка сохранена.",
+  "message.hotbarlayout.no_layout": "Сначала сохрани раскладку клавишей H.",
+  "message.hotbarlayout.restored": "Восстановление завершено. Перемещено: %s, не найдено: %s.",
+  "message.hotbarlayout.close_screen": "Закрой инвентарь или контейнер перед восстановлением.",
+  "message.hotbarlayout.save_error": "Не удалось сохранить раскладку.",
+  "message.hotbarlayout.load_error": "Не удалось прочитать раскладку."
+}
